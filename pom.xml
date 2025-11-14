@@ -1,0 +1,30 @@
+<!-- Ist das standard Wurzelelement für ein Maven-Projekt -->
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0
+                             http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <!-- Eindeutige Projektkoordinaten -->
+    <groupId>de.pascalschwenke.zooapp</groupId>
+    <artifactId>zooapp</artifactId>
+    <version>1.0.0</version>
+    <!-- Art des erzeugten Artefakts (z. B. JAR, WAR) -->
+    <packaging>jar</packaging>
+
+    <!-- Bereich für externe Bibliotheken -->
+    <dependencies>
+        <!-- JUnit 5 für Tests -->
+        <dependency>
+            <!-- Gruppe der Bibliothek -->
+            <groupId>org.junit.jupiter</groupId>
+            <!-- Name des Artefakts -->
+            <artifactId>junit-jupiter-api</artifactId>
+            <!-- Version vom Artefakt -->
+            <version>5.10.0</version>
+            <!-- scope=test bedeutet: nur für Tests, nicht für Produktion -->
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+</project>
